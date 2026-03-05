@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <!-- A tag abaixo garante que o site se adapte a telas pequenas (mobile) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuro Sustentável</title>
+    <!-- Link para o CSS (você vai criar esse arquivo depois) -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome para ícones legais -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- CABEÇALHO / MENU -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <!-- Ícone de folha + título -->
+                <i class="fas fa-leaf" style="color: rgb(132, 177, 121);"></i>
+                <h1>Futuro Sustentável</h1>
+            </div>
+            <!-- Menu de navegação – links que levam a cada seção -->
+            <nav>
+                <ul>
+                    <li><a href="#intro">Introdução</a></li>
+                    <li><a href="#desafios">Desafios</a></li>
+                    <li><a href="#solucoes">Soluções</a></li>
+                    <li><a href="#exemplos">Exemplos</a></li>
+                    <li><a href="#contribuir">Contribuir</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        <!-- Seção de Introdução (página 1) -->
+        <section id="intro" class="section">
+            <div class="container">
+                <h2>O que é futuro sustentável?</h2>
+                <!-- Usamos um grid para colocar texto e imagem lado a lado -->
+                <div class="grid-2">
+                    <div class="texto">
+                        <p>Futuro sustentável é aquele onde conseguimos produzir alimentos, energia e produtos sem destruir o meio ambiente. É o equilíbrio entre:</p>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Crescimento econômico</li>
+                            <li><i class="fas fa-check-circle"></i> Preservação ambiental</li>
+                            <li><i class="fas fa-check-circle"></i> Bem-estar social</li>
+                        </ul>
+                        <!-- Botão interativo (vamos usar no JavaScript) -->
+                        <button class="btn-saiba-mais" data-target="intro-extra">Saiba mais</button>
+                        <!-- Parágrafo extra que aparece ao clicar no botão -->
+                        <p id="intro-extra" class="extra hidden">A ONU definiu 17 Objetivos de Desenvolvimento Sustentável (ODS) para guiar países rumo a esse futuro.</p>
+                    </div>
+                    <div class="imagem">
+                        <!-- Imagem ilustrativa do Unsplash (natureza) -->
+                        <img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Natureza sustentável">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Desafios (página 2) -->
+        <section id="desafios" class="section">
+            <div class="container">
+                <h2>Desafios da produção atual</h2>
+                <div class="cards">
+                    <!-- Card 1 -->
+                    <div class="card">
+                        <i class="fas fa-industry"></i>
+                        <h3>Poluição</h3>
+                        <p>Indústrias liberam gases e resíduos que poluem ar, água e solo.</p>
+                        <!-- Botão para interagir -->
+                        <button class="btn-saiba-mais" data-target="desafio1-extra">+</button>
+                        <p id="desafio1-extra" class="extra hidden">Responsável por 21% das emissões de CO2 no mundo.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="card">
+                        <i class="fas fa-trash-alt"></i>
+                        <h3>Resíduos</h3>
+                        <p>Desperdício e má gestão do lixo, especialmente plásticos.</p>
+                        <button class="btn-saiba-mais" data-target="desafio2-extra">+</button>
+                        <p id="desafio2-extra" class="extra hidden">Apenas 9% de todo plástico já produzido foi reciclado.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="card">
+                        <i class="fas fa-tint"></i>
+                        <h3>Uso da água</h3>
+                        <p>Consumo excessivo e contaminação de rios e aquíferos.</p>
+                        <button class="btn-saiba-mais" data-target="desafio3-extra">+</button>
+                        <p id="desafio3-extra" class="extra hidden">Agricultura responde por 70% do consumo de água doce.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Soluções (página 3) -->
+        <section id="solucoes" class="section">
+            <div class="container">
+                <h2>Soluções sustentáveis</h2>
+                <div class="grid-2">
+                    <div class="imagem">
+                        <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Energia renovável">
+                    </div>
+                    <div class="texto">
+                        <ul>
+                            <li><i class="fas fa-solar-panel"></i> Energia limpa (solar, eólica)</li>
+                            <li><i class="fas fa-recycle"></i> Economia circular (reciclagem, reuso)</li>
+                            <li><i class="fas fa-seedling"></i> Agricultura regenerativa</li>
+                            <li><i class="fas fa-bus"></i> Transporte sustentável</li>
+                        </ul>
+                        <button class="btn-saiba-mais" data-target="solucoes-extra">Ver dado interessante</button>
+                        <p id="solucoes-extra" class="extra hidden">A energia solar cresceu 22% no mundo em 2022.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Exemplos (página 4) -->
+        <section id="exemplos" class="section">
+            <div class="container">
+                <h2>Exemplos de equilíbrio</h2>
+                <div class="cards">
+                    <div class="card">
+                        <i class="fas fa-city"></i>
+                        <h3>Cidades inteligentes</h3>
+                        <p>Curitiba é referência em transporte público e áreas verdes.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-tree"></i>
+                        <h3>Empresas B Corp</h3>
+                        <p>Negócios que equilibram lucro e impacto socioambiental.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-water"></i>
+                        <h3>Preservação marinha</h3>
+                        <p>Áreas protegidas que recuperam a biodiversidade.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Como contribuir (página 5) -->
+        <section id="contribuir" class="section">
+            <div class="container">
+                <h2>Como podemos contribuir?</h2>
+                <div class="grid-2">
+                    <div class="texto">
+                        <ol>
+                            <li>Reduzir, reutilizar e reciclar</li>
+                            <li>Economizar água e energia</li>
+                            <li>Consumir de empresas sustentáveis</li>
+                            <li>Participar de projetos locais</li>
+                        </ol>
+                        <!-- Botão que mostra mensagem inspiradora -->
+                        <button id="btn-frase">Clique para uma frase inspiradora</button>
+                        <p id="frase-inspiradora" class="extra hidden">"O futuro depende daquilo que fazemos no presente." – Mahatma Gandhi</p>
+                    </div>
+                    <div class="imagem">
+                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Mãos plantando">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="container">
+            <p>Site desenvolvido por [Seu nome] - 2º ano Ensino Médio</p>
+            <p>Baseado nos slides sobre futuro sustentável.</p>
+        </div>
+    </footer>
+
+    <!-- Link para o JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

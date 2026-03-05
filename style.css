@@ -1,0 +1,230 @@
+/* ========== RESET BÁSICO ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Faz com que padding e bordas não aumentem a largura dos elementos */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: rgb(253, 250, 246); /* Cor de fundo suave */
+}
+
+/* ========== CONTAINER ========== */
+.container {
+    width: 90%;
+    max-width: 1200px; /* Largura máxima em telas grandes */
+    margin: 0 auto;    /* Centraliza o conteúdo */
+    padding: 0 20px;
+}
+
+/* ========== CABEÇALHO ========== */
+header {
+    background-color: rgb(255, 251, 230); /* Cor creme */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;   /* Menu fixo no topo */
+    top: 0;
+    z-index: 100;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between; /* Espaça logo e menu */
+    align-items: center;
+    flex-wrap: wrap; /* Permite quebra em mobile */
+    padding: 15px 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo i {
+    font-size: 2rem; /* Tamanho do ícone */
+}
+
+.logo h1 {
+    font-size: 1.5rem;
+    color: rgb(132, 177, 121); /* Verde principal */
+}
+
+/* Menu de navegação */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(132, 177, 121);
+    font-weight: 600;
+    transition: color 0.3s; /* Efeito suave ao passar o mouse */
+}
+
+nav ul li a:hover {
+    color: rgb(162, 203, 139); /* Verde mais claro */
+}
+
+/* ========== SEÇÕES ========== */
+.section {
+    padding: 60px 0;
+    border-bottom: 1px solid rgb(232, 245, 189); /* Linha suave entre seções */
+}
+
+.section:nth-child(even) {
+    background-color: rgb(250, 241, 230); /* Cor de fundo alternada */
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: rgb(132, 177, 121);
+    font-size: 2rem;
+}
+
+/* ========== GRID 2 COLUNAS ========== */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Duas colunas iguais */
+    gap: 40px;
+    align-items: center;
+}
+
+/* Estilo para imagens */
+.imagem img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* ========== LISTAS ========== */
+ul, ol {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+ul li, ol li {
+    margin-bottom: 10px;
+}
+
+ul i {
+    color: rgb(162, 203, 139);
+    margin-right: 10px;
+}
+
+/* ========== CARDS ========== */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsivo: mínimo 250px */
+    gap: 30px;
+}
+
+.card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Efeito de levantar */
+    box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+}
+
+.card i {
+    font-size: 3rem;
+    color: rgb(132, 177, 121);
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: rgb(132, 177, 121);
+}
+
+/* ========== BOTÕES ========== */
+button {
+    background-color: rgb(199, 234, 187);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #2d5a27;
+    transition: background-color 0.3s;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: rgb(162, 203, 139);
+}
+
+/* Classe para esconder elementos (usado no JS) */
+.hidden {
+    display: none;
+}
+
+/* Texto extra que aparece ao clicar */
+.extra {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: rgb(232, 245, 189);
+    border-radius: 5px;
+    font-style: italic;
+}
+
+/* ========== RODAPÉ ========== */
+footer {
+    background-color: rgb(132, 177, 121);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* ========== RESPONSIVIDADE ========== */
+@media (max-width: 768px) {
+    /* Para tablets e celulares */
+    header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    .grid-2 {
+        grid-template-columns: 1fr; /* Uma coluna só */
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    .section {
+        padding: 40px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Celulares pequenos */
+    .logo h1 {
+        font-size: 1.2rem;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav ul li a {
+        font-size: 0.9rem;
+    }
+}
